@@ -1,0 +1,6 @@
+├── index.html       → Landing / Home page
+├── about.html       → About the ministry
+├── programs.html    → Ministries & outreach programs
+├── events.html      → Upcoming events & crusades
+├── gallery.html     → Photos & media
+├── contact.html     → Contact & social links
